@@ -47,7 +47,7 @@ The model is a **Transformer encoder-decoder** optimized for compact, efficient 
 
 ### Installation
 ```bash
-git clone <YOUR_REPO_URL>
+git clone https://github.com/Ashraf8amir/Transformer-EN2AR-Translation.git
 cd Task_NLP
 python -m venv .venv
 .\.venv\Scripts\activate
